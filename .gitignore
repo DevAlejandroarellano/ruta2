@@ -1,0 +1,14 @@
+node_modules/
+.env
+dist/
+build/
+firebase-service-account.json
+backend/firebase-service-account.json
+
+# Configuracion local de Claude Code (por maquina, no compartir)
+**/.claude/settings.json
+**/.claude/settings.local.json
+
+# Herramientas locales
+.qodo/
+.expo/

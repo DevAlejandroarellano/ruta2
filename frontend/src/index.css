@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: "Poppins", ui-sans-serif, system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+/* ─────────────────────────────────────────
+   Tarjeta de unidad (popup de Leaflet)
+   La tarjeta define su propio fondo, radio y
+   sombra; el popup de Leaflet solo la envuelve
+   sin agregar relleno ni bordes duplicados.
+───────────────────────────────────────── */
+.popup-unidad .leaflet-popup-content-wrapper {
+  padding: 0;
+  border-radius: 0.75rem;
+  overflow: hidden;
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.2);
+}
+
+.popup-unidad .leaflet-popup-content {
+  margin: 0;
+  width: auto !important;
+}
+
+.popup-unidad .leaflet-popup-tip {
+  box-shadow: 0 4px 10px -2px rgba(0, 0, 0, 0.15);
+}
+
+@media (max-width: 480px) {
+  .popup-unidad .leaflet-popup-content-wrapper {
+    max-width: 78vw;
+  }
+}

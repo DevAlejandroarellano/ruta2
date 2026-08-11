@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "926695282668",
+    "project_id": "ruta-durango",
+    "storage_bucket": "ruta-durango.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:926695282668:android:f5c26781b0a5405e9212c9",
+        "android_client_info": {
+          "package_name": "com.rutadurango.estudiante"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "926695282668-b5on6seaoabscj21a4u5ksgdhr4oau30.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.rutadurango.estudiante",
+            "certificate_hash": "607a07d869673ff4bce24dc6597810564bef3516"
+          }
+        },
+        {
+          "client_id": "926695282668-g0qbgebt22olomjven73if2lt6hn7ui6.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCcPXDxqzmFS4MnJEXD65ULZIZT739tUGo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "926695282668-g0qbgebt22olomjven73if2lt6hn7ui6.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
